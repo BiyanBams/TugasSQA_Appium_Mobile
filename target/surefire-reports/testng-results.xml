@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-11T03:41:52 WIB" name="Google SDET Suite" finished-at="2025-08-11T03:42:45 WIB" duration-ms="52659">
+    <groups>
+    </groups>
+    <test started-at="2025-08-11T03:41:52 WIB" name="Calculator Test" finished-at="2025-08-11T03:42:45 WIB" duration-ms="52659">
+      <class name="com.juaracoding.calculator.InventoryTest">
+        <test-method signature="TC0007()[pri:0, instance:com.juaracoding.calculator.InventoryTest@15eb5ee5]" started-at="2025-08-11T03:42:03 WIB" name="TC0007" finished-at="2025-08-11T03:42:19 WIB" duration-ms="16138" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC0007 -->
+        <test-method signature="TC0008()[pri:0, instance:com.juaracoding.calculator.InventoryTest@15eb5ee5]" started-at="2025-08-11T03:42:19 WIB" name="TC0008" finished-at="2025-08-11T03:42:31 WIB" duration-ms="11987" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC0008 -->
+        <test-method signature="TC0010_zoomInOutProductImage()[pri:0, instance:com.juaracoding.calculator.InventoryTest@15eb5ee5]" started-at="2025-08-11T03:42:31 WIB" name="TC0010_zoomInOutProductImage" finished-at="2025-08-11T03:42:45 WIB" duration-ms="13522" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC0010_zoomInOutProductImage -->
+      </class> <!-- com.juaracoding.calculator.InventoryTest -->
+      <class name="com.juaracoding.calculator.LoginTest">
+        <test-method signature="TC0001()[pri:0, instance:com.juaracoding.calculator.LoginTest@4ac3c60d]" started-at="2025-08-11T03:41:52 WIB" name="TC0001" finished-at="2025-08-11T03:42:03 WIB" duration-ms="10978" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC0001 -->
+      </class> <!-- com.juaracoding.calculator.LoginTest -->
+    </test> <!-- Calculator Test -->
+  </suite> <!-- Google SDET Suite -->
+</testng-results>

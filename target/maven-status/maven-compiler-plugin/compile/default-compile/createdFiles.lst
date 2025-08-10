@@ -1,0 +1,7 @@
+com\juaracoding\calculator\components\HeaderComponent.class
+com\juaracoding\calculator\utils\DragPositionUtil.class
+com\juaracoding\calculator\screens\InventoryScreen.class
+com\juaracoding\calculator\utils\PinchUtil.class
+com\juaracoding\calculator\App.class
+com\juaracoding\calculator\screens\LoginScreen.class
+com\juaracoding\calculator\utils\DriverUtil.class
